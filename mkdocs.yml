@@ -50,6 +50,7 @@ markdown_extensions:
 
 nav:
   - Home: index.md
+  - "Tutorial: Build Your Own": tutorial.md
   - Edges -- Friendships and Handshakes: concepts/edges.md
   - Pattern Matching -- Finding Friends Who Like Pizza: concepts/matching.md
   - Nodes -- People at a Party: concepts/nodes.md

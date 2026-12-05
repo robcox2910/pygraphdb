@@ -39,7 +39,13 @@ In this project, you'll build your own graph database from scratch:
 5. How to save and load your graph
 6. How to write queries (questions) in a language similar to Neo4j's Cypher
 
-Let's get started!
+Want to build one yourself first? The
+[step-by-step tutorial](tutorial.md) has you write a tiny graph database,
+with friendships, a shortest-path search and friend suggestions, in about
+70 lines of plain Python.
+
+Or read on to see how PyGraphDB does it, starting with
+[nodes](concepts/nodes.md).
 
 ## Install
 
