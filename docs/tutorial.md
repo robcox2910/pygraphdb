@@ -20,7 +20,7 @@ to write.
 
 Make a new file called `tiny_graph.py` and build it up as you go.
 
-## Step 1: Nodes are people at a party
+## Step 1: Nodes Are People at a Party
 
 A node is one dot on the whiteboard. Like a guest at a party, each one
 has a wristband number so you can tell it apart from the rest (its ID), a
@@ -91,7 +91,7 @@ Alice and Charlie are both 13. Pizza is a node too, with the label `Food`
 and no properties at all. Anything you want to draw on the whiteboard can
 be a node.
 
-## Step 2: Edges are arrows, written in two address books
+## Step 2: Edges Are Arrows, Written in Two Address Books
 
 An edge is a line between two nodes. Ours are arrows: they go from one
 node (the source) to another (the target), and each has a type saying
@@ -148,7 +148,7 @@ print(school.incoming["Pizza"])
 There are 4 arrows in the big list. Alice's outgoing book holds just her
 two, and Pizza's incoming book says who points at it.
 
-## Step 3: Who's next door?
+## Step 3: Who's Next Door?
 
 The nodes one arrow away from a node are its neighbours. With the address
 books in place, `neighbours` is short: open the right book (outgoing or
@@ -186,7 +186,7 @@ rest of the graph.
 Neighbours come back in the order their arrows were drawn, so you get the
 same answer every time you run the program.
 
-## Step 4: How many handshakes from Alice to Fatima?
+## Step 4: How Many Handshakes From Alice to Fatima?
 
 Alice doesn't know Fatima, but maybe Alice knows someone who knows someone
 who knows Fatima. The shortest chain of friends between two people is the
@@ -259,7 +259,7 @@ you don't pass a type, BFS follows any arrow, so it can get from Fatima to
 Pizza through Ethan, who likes it. Ask for friendships only and you get
 `None`, because no `FRIENDS_WITH` arrow points at Pizza.
 
-## Step 5: People you might know
+## Step 5: People You Might Know
 
 Social networks often suggest new friends by looking at your friends' friends.
 If two of your friends both know Diana, you probably should too.
@@ -302,7 +302,7 @@ Bob and Charlie are both friends with Diana, so she's top of Alice's list
 with 2 friends in common. Fatima only knows Ethan, and Ethan's only other
 friend is Diana.
 
-## The whole program
+## The Whole Program
 
 Here's everything together, with a demo at the bottom that builds the
 whole school (George has just arrived and hasn't made any friends yet),
@@ -444,7 +444,7 @@ by opening an address book or by following arrows out from one person.
 None of them read through the big list of edges. George has no friends yet, so there's no chain to him and nobody
 to suggest.
 
-## Make it better
+## Make It Better
 
 Your graph database works, but it has some gaps. It forgets everything
 when the program ends, you can't take an arrow away, and you have to

@@ -6,7 +6,7 @@ is simplified but follows the same idea.
 
 Think of it like asking questions in a specific format:
 - "MATCH" means "find me..."
-- "(n:Person)" means "a node labeled Person, call it n"
+- "(n:Person)" means "a node labelled Person, call it n"
 - "-[:KNOWS]->" means "connected by a KNOWS relationship"
 - "WHERE n.name = 'Alice'" means "but only if the name is Alice"
 - "RETURN m" means "give me back the thing called m"

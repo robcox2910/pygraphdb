@@ -67,7 +67,7 @@ class TestFilePersistence:
 
 
 class TestJsonSerialization:
-    """Test in-memory JSON serialization."""
+    """Test in-memory JSON serialisation."""
 
     def test_to_json_string(self) -> None:
         """Convert a graph to a JSON string."""

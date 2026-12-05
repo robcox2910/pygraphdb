@@ -85,10 +85,10 @@ class TestNodeProperties:
 
 
 class TestNodeSerialization:
-    """Test node serialization to/from dictionaries."""
+    """Test node serialisation to/from dictionaries."""
 
     def test_to_dict(self) -> None:
-        """Serialize a node to a dictionary."""
+        """Serialise a node to a dictionary."""
         node = Node(node_id="1", label="Person", properties={"name": "Alice"})
         data = node.to_dict()
         assert data["node_id"] == "1"
@@ -96,7 +96,7 @@ class TestNodeSerialization:
         assert data["properties"] == {"name": "Alice"}
 
     def test_from_dict(self) -> None:
-        """Deserialize a node from a dictionary."""
+        """Deserialise a node from a dictionary."""
         data: dict[str, object] = {
             "node_id": "1",
             "label": "Person",
@@ -108,7 +108,7 @@ class TestNodeSerialization:
         assert node.properties == {"name": "Alice"}
 
     def test_round_trip(self) -> None:
-        """Serialize then deserialize preserves all data."""
+        """Serialise then deserialise preserves all data."""
         original = Node(node_id="1", label="City", properties={"name": "London", "pop": 9000000})
         restored = Node.from_dict(original.to_dict())
         assert restored.node_id == original.node_id

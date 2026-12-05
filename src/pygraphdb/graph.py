@@ -49,7 +49,7 @@ class Graph:
     """
 
     def __init__(self) -> None:
-        """Initialize an empty graph."""
+        """Initialise an empty graph."""
         self._nodes: dict[str, Node] = {}
         self._edges: dict[str, Edge] = {}
         # node id -> ids of its outgoing / incoming edges. A dict with no
