@@ -1,3 +1,8 @@
+---
+title: "Saving a graph database to a JSON file"
+description: "How PyGraphDB saves a graph to JSON and loads it back, and how it saves safely so a crash never leaves half a file."
+---
+
 # Persistence -- Saving Your Graph
 
 ## The Analogy
@@ -6,7 +11,7 @@ Think about saving a video game. You've spent hours building your world, and you
 
 Our graph database works the same way! You can save your entire graph (every node and every edge) to a **JSON file** on disk, and load it back later.
 
-## What is JSON?
+## What Is JSON?
 
 JSON (JavaScript Object Notation) is a text format that's easy for both humans and computers to read:
 
@@ -38,19 +43,35 @@ save_graph(g, "my_friends.json")
 
 # Later... load it back (like loading a saved game)
 g2 = load_graph("my_friends.json")
-print(g2.get_node("alice").properties["name"])  # "Alice"
+print(g2.get_node("alice").properties["name"])
 ```
 
-## In-Memory Serialization
+Output:
 
-**Serialization** means turning your graph into text (here, JSON) that can
+```
+Alice
+```
+
+This saves `my_friends.json` in the folder you run it from.
+
+## In-Memory Serialisation
+
+**Serialisation** means turning your graph into text (here, JSON) that can
 be stored or sent somewhere, and back again. Sometimes you want a JSON string without saving to disk (for example, to send over a network):
 
 ```python
 from pygraphdb import graph_to_json, graph_from_json
 
+# Carrying on from above, with the same graph g
 json_string = graph_to_json(g)
 restored = graph_from_json(json_string)
+print(restored.get_node("bob").properties["name"])
+```
+
+Output:
+
+```
+Bob
 ```
 
 ## Saving Safely
@@ -81,7 +102,7 @@ that names the file. It never quietly hands back an empty database -- that
 would be like a game starting a brand-new save and then overwriting your
 old one the next time you pressed "save".
 
-## Next Up
+## What's Next
 
 Head to [Queries](queries.md) to ask your graph questions in a language
 like Neo4j's Cypher.

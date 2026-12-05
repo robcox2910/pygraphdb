@@ -1,3 +1,8 @@
+---
+title: "Graph traversal: BFS and DFS explained"
+description: "How breadth-first search (BFS) and depth-first search (DFS) walk through a graph, explained with a maze."
+---
+
 # Traversal -- Exploring a Maze
 
 ## The Analogy
@@ -56,10 +61,10 @@ DFS follows Bob all the way to Diana before coming back for Charlie.
 
 | Strategy | Best For | Think Of It As |
 |----------|----------|----------------|
-| BFS | Finding nearest neighbors, shortest paths | Ripples in a pond |
-| DFS | Exploring all possibilities, detecting cycles | Following a trail |
+| BFS | Finding nearest neighbours, shortest paths | Ripples in a pond |
+| DFS | Exploring all possibilities, detecting cycles (loops that lead back to where you started) | Following a trail |
 
-## Next Up
+## What's Next
 
 Head to [Pathfinding](pathfinding.md) to use BFS to find the shortest
 route between two nodes.

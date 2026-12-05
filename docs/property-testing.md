@@ -1,3 +1,8 @@
+---
+title: "Property testing a graph database with Hypothesis"
+description: "How PyGraphDB uses property-based tests to check that breadth-first search visits every reachable place exactly once, and nowhere else."
+---
+
 # Property Testing (Every Reachable Place, Exactly Once)
 
 ## The Town Surveyor

@@ -1,3 +1,8 @@
+---
+title: "Pattern matching in a graph database"
+description: "How to find every node or edge that fits a description, by label, relationship type and properties."
+---
+
 # Pattern Matching -- Finding Friends Who Like Pizza
 
 ## The Analogy
@@ -66,7 +71,7 @@ Output:
 The real power comes from combining label AND property filters:
 
 ```python
-# Find 13-year-old people who like pizza
+# Carrying on from above: find 13-year-old people who like pizza
 young_pizza_fans = find_nodes(g, label="Person", properties={"age": 13, "likes": "pizza"})
 print([n.properties["name"] for n in young_pizza_fans])
 ```
@@ -77,7 +82,7 @@ Output:
 ['Alice', 'Charlie']
 ```
 
-## Next Up
+## What's Next
 
 Head to [Persistence](persistence.md) to save your graph to a file and
 load it back.

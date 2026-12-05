@@ -51,13 +51,13 @@ markdown_extensions:
 nav:
   - Home: index.md
   - "Tutorial: Build Your Own": tutorial.md
-  - Nodes -- People at a Party: concepts/nodes.md
-  - Edges -- Friendships and Handshakes: concepts/edges.md
-  - Traversal -- Exploring a Maze: concepts/traversal.md
-  - Pathfinding -- GPS Directions: concepts/pathfinding.md
-  - Pattern Matching -- Finding Friends Who Like Pizza: concepts/matching.md
-  - Persistence -- Saving Your Graph: concepts/persistence.md
-  - Queries -- Asking Questions About Your Network: concepts/queries.md
+  - Nodes: concepts/nodes.md
+  - Edges: concepts/edges.md
+  - Traversal: concepts/traversal.md
+  - Pathfinding: concepts/pathfinding.md
+  - Pattern Matching: concepts/matching.md
+  - Persistence: concepts/persistence.md
+  - Queries: concepts/queries.md
   - Property Testing: property-testing.md
   # series-nav:start
   - The series:
