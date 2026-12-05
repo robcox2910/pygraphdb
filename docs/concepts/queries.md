@@ -5,7 +5,6 @@
 Imagine you could talk to your whiteboard and ask it questions in English:
 - "Show me all the Students"
 - "Who does Alice know?"
-- "Find everyone Alice knows through Bob"
 
 Real graph databases use a language called **Cypher** for exactly this. It's like SQL (the language for regular databases) but designed for graphs. Our version is simplified but follows the same ideas!
 
@@ -56,3 +55,5 @@ alice_friends = execute_query(g, 'MATCH (n:Person)-[:KNOWS]->(m) WHERE n.name = 
 | `-[:TYPE]->` | A directed relationship | `-[:KNOWS]->` |
 | `WHERE` | Filter condition | `WHERE n.age = "13"` |
 | `RETURN` | What to give back | `RETURN n` |
+
+Values in a `WHERE` must always be in quotes, even numbers. `WHERE n.age = 13` (no quotes) raises a `QuerySyntaxError` that says values must be quoted. The stored value is turned into text before it is compared, so `WHERE n.age = "13"` matches an age stored as the number `13` or as the text `"13"`.

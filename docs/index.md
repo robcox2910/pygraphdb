@@ -24,10 +24,12 @@ But what if you want to know: "Who are Alice's friends' friends?" With a list, y
 
 ## Real-World Graph Databases
 
-Companies like Facebook, Twitter, and Google use graph databases every day:
-- **Facebook**: "People You May Know" follows friend-of-friend connections
-- **Google Maps**: Finds the shortest route between two places
-- **Netflix**: "Because you watched X" follows similarity connections
+Lots of everyday apps solve problems that are really graph problems, and graphs are a great way to model them:
+- **Friend suggestions**: "People You May Know" follows friend-of-friend connections
+- **Route finding**: a maps app finds the shortest route between two places
+- **Recommendations**: "Because you watched X" follows similarity connections
+
+Real graph databases, like Neo4j, are built to store and search exactly this kind of data.
 
 ## What You'll Learn
 
