@@ -74,10 +74,10 @@ class TestEdgeProperties:
 
 
 class TestEdgeSerialization:
-    """Test edge serialization to/from dictionaries."""
+    """Test edge serialisation to/from dictionaries."""
 
     def test_to_dict(self) -> None:
-        """Serialize an edge to a dictionary."""
+        """Serialise an edge to a dictionary."""
         edge = Edge(
             edge_id="e1",
             source_id="1",
@@ -92,7 +92,7 @@ class TestEdgeSerialization:
         assert data["rel_type"] == "KNOWS"
 
     def test_from_dict(self) -> None:
-        """Deserialize an edge from a dictionary."""
+        """Deserialise an edge from a dictionary."""
         data: dict[str, object] = {
             "edge_id": "e1",
             "source_id": "1",
@@ -105,7 +105,7 @@ class TestEdgeSerialization:
         assert edge.rel_type == "LIKES"
 
     def test_round_trip(self) -> None:
-        """Serialize then deserialize preserves all data."""
+        """Serialise then deserialise preserves all data."""
         original = Edge(
             edge_id="e1",
             source_id="a",

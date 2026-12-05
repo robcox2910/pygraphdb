@@ -9,7 +9,7 @@ graph (all nodes and edges) to a JSON file, and later load it
 back into memory to continue working with it.
 
 JSON is a text format that both humans and computers can read --
-it looks like a nicely organized list with curly braces and colons.
+it looks like a nicely organised list with curly braces and colons.
 
 Example:
     >>> from pygraphdb.graph import Graph
@@ -103,10 +103,10 @@ def load_graph(file_path: str | Path) -> Graph:
 
 
 def graph_to_json(graph: Graph) -> str:
-    """Serialize a graph to a JSON string (without writing to disk).
+    """Serialise a graph to a JSON string (without writing to disk).
 
     Args:
-        graph: The graph to serialize.
+        graph: The graph to serialise.
 
     Returns:
         A JSON string representation of the graph.
@@ -116,7 +116,7 @@ def graph_to_json(graph: Graph) -> str:
 
 
 def graph_from_json(json_string: str) -> Graph:
-    """Deserialize a graph from a JSON string.
+    """Deserialise a graph from a JSON string.
 
     Args:
         json_string: A JSON string representing a graph.

@@ -281,10 +281,10 @@ class TestGraphNeighbors:
 
 
 class TestGraphSerialization:
-    """Test graph serialization to/from dictionaries."""
+    """Test graph serialisation to/from dictionaries."""
 
     def test_to_dict(self) -> None:
-        """Serialize a graph to a dictionary."""
+        """Serialise a graph to a dictionary."""
         g = Graph()
         g.add_node("1", label="Person")
         g.add_node("2", label="City")
@@ -294,7 +294,7 @@ class TestGraphSerialization:
         assert isinstance(data["edges"], list)
 
     def test_from_dict(self) -> None:
-        """Deserialize a graph from a dictionary."""
+        """Deserialise a graph from a dictionary."""
         data: dict[str, object] = {
             "nodes": [
                 {"node_id": "1", "label": "Person", "properties": {}},
@@ -315,7 +315,7 @@ class TestGraphSerialization:
         assert g.edge_count == ONE_EDGE
 
     def test_round_trip(self) -> None:
-        """Serialize then deserialize preserves structure."""
+        """Serialise then deserialise preserves structure."""
         g = Graph()
         g.add_node("1", label="A")
         g.add_node("2", label="B")

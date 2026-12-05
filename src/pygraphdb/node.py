@@ -2,7 +2,7 @@
 
 Imagine a party where every guest wears a name tag. Each person (node)
 has a unique ID (like their phone number), a label (like "Student" or
-"Teacher"), and properties (like their name, age, or favorite color).
+"Teacher"), and properties (like their name, age, or favourite colour).
 
 A node is the building block of a graph. By itself it's just a dot on
 a whiteboard -- but connect it to other nodes with edges, and suddenly
