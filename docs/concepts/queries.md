@@ -44,6 +44,18 @@ alice = execute_query(g, 'MATCH (n:Person) WHERE n.name = "Alice" RETURN n')
 
 # Find everyone Alice knows
 alice_friends = execute_query(g, 'MATCH (n:Person)-[:KNOWS]->(m) WHERE n.name = "Alice" RETURN m')
+
+print([n.properties["name"] for n in everyone])
+print([n.properties["name"] for n in alice])
+print([n.properties["name"] for n in alice_friends])
+```
+
+Output:
+
+```
+['Alice', 'Bob', 'Charlie']
+['Alice']
+['Bob', 'Charlie']
 ```
 
 ## Query Parts Cheat Sheet

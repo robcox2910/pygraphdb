@@ -40,3 +40,8 @@ This makes it easy to ask questions like "show me all the Students."
 ## Properties are Flexible
 
 Unlike a rigid spreadsheet where every row must have the same columns, node properties are flexible. One Student might have a `gpa` property while another doesn't -- and that's perfectly fine!
+
+## Next Up
+
+People on their own don't make a party. Head to
+[Edges](edges.md) to connect them.

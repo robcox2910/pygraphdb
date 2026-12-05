@@ -23,11 +23,18 @@ g.add_node("3", label="Person", properties={"name": "Charlie", "age": 13, "likes
 
 # Find all pizza lovers
 pizza_fans = find_nodes(g, properties={"likes": "pizza"})
-# Result: Alice and Charlie
+print([n.properties["name"] for n in pizza_fans])
 
 # Find all people (by label)
 people = find_nodes(g, label="Person")
-# Result: Alice, Bob, and Charlie
+print([n.properties["name"] for n in people])
+```
+
+Output:
+
+```
+['Alice', 'Charlie']
+['Alice', 'Bob', 'Charlie']
 ```
 
 ## Matching Edges Too
@@ -35,11 +42,23 @@ people = find_nodes(g, label="Person")
 You can also search for specific relationships:
 
 ```python
+# Carrying on from above: Alice is friends with Bob
+g.add_edge("e1", "1", "2", rel_type="FRIENDS_WITH")
+
 # Find all FRIENDS_WITH relationships
 friendships = find_edges(g, rel_type="FRIENDS_WITH")
+print([(e.source_id, e.target_id) for e in friendships])
 
 # Find all edges from Alice
 alice_connections = find_edges(g, source_id="1")
+print(len(alice_connections))
+```
+
+Output:
+
+```
+[('1', '2')]
+1
 ```
 
 ## Combining Criteria
@@ -49,4 +68,16 @@ The real power comes from combining label AND property filters:
 ```python
 # Find 13-year-old people who like pizza
 young_pizza_fans = find_nodes(g, label="Person", properties={"age": 13, "likes": "pizza"})
+print([n.properties["name"] for n in young_pizza_fans])
 ```
+
+Output:
+
+```
+['Alice', 'Charlie']
+```
+
+## Next Up
+
+Head to [Persistence](persistence.md) to save your graph to a file and
+load it back.

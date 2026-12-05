@@ -41,14 +41,6 @@ In this project, you'll build your own graph database from scratch:
 5. How to save and load your graph
 6. How to write queries (questions) in a language similar to Neo4j's Cypher
 
-Want to build one yourself first? The
-[step-by-step tutorial](tutorial.md) has you write a tiny graph database,
-with friendships, a shortest-path search and friend suggestions, in about
-70 lines of plain Python.
-
-Or read on to see how PyGraphDB does it, starting with
-[nodes](concepts/nodes.md).
-
 ## Install
 
 ```bash
@@ -56,3 +48,14 @@ pip install fromscratch-pygraphdb
 ```
 
 Or get the whole series at once with `pip install fromscratch-pystack`. To read the code or run the tests, clone it from [GitHub](https://github.com/robcox2910/pygraphdb).
+
+## Let's Start!
+
+Want to build one yourself first? The
+[step-by-step tutorial](tutorial.md) has you write a tiny graph database,
+with friendships, a shortest-path search and friend suggestions, in about
+70 lines of plain Python.
+
+Or read on to see how PyGraphDB does it, starting with
+[nodes](concepts/nodes.md). Each page ends with a "Next Up" link to the
+next one.

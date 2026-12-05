@@ -25,9 +25,20 @@ g.add_edge("e1", "alice", "bob", rel_type="FRIENDS_WITH", properties={"since": 2
 Our edges are **directed** -- like arrows, not lines. "Alice FOLLOWS Bob" doesn't mean "Bob FOLLOWS Alice." If you want a mutual friendship, you need two edges:
 
 ```python
-g.add_edge("e1", "alice", "bob", rel_type="FRIENDS_WITH")
+# Carrying on from above: e1 already goes from Alice to Bob,
+# so one more edge back the other way makes it mutual.
 g.add_edge("e2", "bob", "alice", rel_type="FRIENDS_WITH")
+print([n.node_id for n in g.get_neighbors("bob", direction="outgoing")])
 ```
+
+Output:
+
+```
+['alice']
+```
+
+Every edge needs its own ID, so the second one is `"e2"`. Adding another
+edge called `"e1"` would raise an error.
 
 ## Multiple Relationships
 
@@ -50,3 +61,8 @@ it's the whole reason they're good at following connections. Every time an
 edge is added or removed, both end nodes' address books are updated, so they
 never get out of step. Neighbours come back in the order their edges were
 added, so you get the same answer every time.
+
+## Next Up
+
+Head to [Traversal](traversal.md) to walk through a graph one edge at a
+time.
