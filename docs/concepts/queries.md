@@ -1,3 +1,8 @@
+---
+title: "A Cypher-like query language for graphs"
+description: "How MATCH, WHERE and RETURN queries ask questions about a graph, in a small language like Neo4j's Cypher."
+---
+
 # Queries -- Asking Questions About Your Network
 
 ## The Analogy
@@ -18,7 +23,7 @@ MATCH (variable:Label)-[:RELATIONSHIP]->(other_variable) WHERE conditions RETURN
 
 Let's break that down:
 - `MATCH` = "Find me..."
-- `(n:Person)` = "...a node labeled Person (call it n)..."
+- `(n:Person)` = "...a node labelled Person (call it n)..."
 - `-[:KNOWS]->` = "...connected by a KNOWS relationship to..."
 - `(m)` = "...another node (call it m)..."
 - `WHERE n.name = "Alice"` = "...but only where n's name is Alice..."
@@ -69,3 +74,10 @@ Output:
 | `RETURN` | What to give back | `RETURN n` |
 
 Values in a `WHERE` must always be in quotes, even numbers. `WHERE n.age = 13` (no quotes) raises a `QuerySyntaxError` that says values must be quoted. The stored value is turned into text before it is compared, so `WHERE n.age = "13"` matches an age stored as the number `13` or as the text `"13"`.
+
+## What's Next
+
+That's the last concept page. Go back to the [home page](../index.md) for
+the full list, or try the [tutorial](../tutorial.md) and add a query
+language of your own to the tiny graph database you build there. To see how
+PyGraphDB is tested, read [Property Testing](../property-testing.md).

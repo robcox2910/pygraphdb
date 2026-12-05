@@ -1,6 +1,8 @@
 # PyGraphDB
 
-An educational graph database library built from scratch in Python. Part of the **PyLearn** educational platform for kids aged 12+.
+Build your own graph database in Python: nodes, edges, traversal, shortest paths and a Cypher-like query language.
+
+Part of the [From scratch in Python](https://robcox2910.github.io/) series.
 
 A graph database stores data as **nodes** (entities) and **edges** (relationships) -- like a social network map where people are dots and friendships are lines connecting them.
 
@@ -13,7 +15,7 @@ A graph database stores data as **nodes** (entities) and **edges** (relationship
 - **Pattern Matching** -- Search for nodes and edges by label, type, or properties
 - **Cypher-like Queries** -- Ask questions with a simple query language inspired by Neo4j's Cypher
 - **Persistence** -- Save and load your graph to/from JSON files
-- **Neighbor & Degree** -- Find connected nodes and count connections
+- **Neighbours & Degree** -- Find connected nodes and count connections
 
 ## Quick Start
 
@@ -43,7 +45,7 @@ print([n.properties["name"] for n in path])  # ['Alice', 'Bob', 'Charlie']
 
 # Query with Cypher-like syntax
 results = execute_query(g, 'MATCH (n:Person) WHERE n.name = "Alice" RETURN n')
-print(results[0].properties["name"])  # 'Alice'
+print(results[0].properties["name"])  # Alice
 
 # Pattern matching
 teenagers = find_nodes(g, label="Person")

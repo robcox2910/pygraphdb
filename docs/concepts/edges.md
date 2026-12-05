@@ -1,3 +1,8 @@
+---
+title: "Edges: connecting nodes in a graph database"
+description: "How directed, typed edges connect nodes, and how each node keeps its own address book of edges for fast lookups."
+---
+
 # Edges -- Friendships and Handshakes
 
 ## The Analogy
@@ -62,7 +67,7 @@ edge is added or removed, both end nodes' address books are updated, so they
 never get out of step. Neighbours come back in the order their edges were
 added, so you get the same answer every time.
 
-## Next Up
+## What's Next
 
 Head to [Traversal](traversal.md) to walk through a graph one edge at a
 time.

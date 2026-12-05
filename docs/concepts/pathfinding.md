@@ -1,10 +1,15 @@
+---
+title: "Shortest paths in a graph with BFS"
+description: "How breadth-first search finds the shortest path between two nodes, and how to list every path, explained with GPS directions."
+---
+
 # Pathfinding -- GPS Directions
 
 ## The Analogy
 
 When you type an address into a maps app, it works out a **route** from where you are to where you want to go. Our pathfinding algorithm finds the **shortest route** through a graph!
 
-Instead of streets and intersections, we have nodes and edges. Instead of distance in kilometers, we count the number of edges (hops) between nodes.
+Instead of streets and intersections, we have nodes and edges. Instead of distance in kilometres, we count the number of edges (hops) between nodes.
 
 ## How It Works
 
@@ -50,6 +55,7 @@ Sometimes you don't just want the shortest route -- you want to see all options!
 ```python
 from pygraphdb import all_paths
 
+# Carrying on from above, with the same graph g
 paths = all_paths(g, "London", "Rome")
 for path in paths:
     print(" -> ".join(city.node_id for city in path))
@@ -62,7 +68,7 @@ London -> Paris -> Berlin -> Rome
 London -> Madrid -> Rome
 ```
 
-## Next Up
+## What's Next
 
 Head to [Pattern Matching](matching.md) to find every node or edge that
 fits a description.

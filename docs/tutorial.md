@@ -114,6 +114,7 @@ target's book of incoming arrows. Finding Alice's friends then means
 opening Alice's book and nothing else, however big the school grows.
 Add this method:
 
+<!-- fmt:off -->
 ```python
     def add_edge(self, source, rel_type, target):
         """Draw an arrow from source to target and write it in both address books."""
@@ -124,6 +125,7 @@ Add this method:
         self.outgoing[source].append((rel_type, target))
         self.incoming[target].append((rel_type, source))
 ```
+<!-- fmt:on -->
 
 Try it:
 
@@ -153,12 +155,14 @@ books in place, `neighbours` is short: open the right book (outgoing or
 incoming), and keep the entries whose type matches. Leave out the type
 and you get every neighbour. Add this method:
 
+<!-- fmt:off -->
 ```python
     def neighbours(self, node_id, rel_type=None, direction="out"):
         """Return the nodes one arrow away, read straight from the address book."""
         book = self.outgoing if direction == "out" else self.incoming
         return [other for kind, other in book[node_id] if rel_type in (None, kind)]
 ```
+<!-- fmt:on -->
 
 Try it:
 
@@ -202,6 +206,7 @@ That stops BFS visiting anyone twice, and once it reaches Fatima it can
 walk back along `came_from` to Alice to rebuild the path. Add this
 method:
 
+<!-- fmt:off -->
 ```python
     def shortest_path(self, start, goal, rel_type=None):
         """Return the path with the fewest hops from start to goal, or None."""
@@ -221,6 +226,7 @@ method:
                     queue.append(other)
         return None
 ```
+<!-- fmt:on -->
 
 Try it. First, give the school a few more people and friendships, and let
 Ethan like pizza too:
@@ -265,6 +271,7 @@ you have in common. A `Counter` does the counting, and the results come
 back sorted with the most friends in common first, then by name, so ties
 always come out in the same order. Add this method:
 
+<!-- fmt:off -->
 ```python
     def recommend(self, person):
         """Suggest friends of friends, the ones with most friends in common first."""
@@ -277,6 +284,7 @@ always come out in the same order. Add this method:
         )
         return sorted(in_common.items(), key=lambda item: (-item[1], item[0]))
 ```
+<!-- fmt:on -->
 
 Try it:
 
