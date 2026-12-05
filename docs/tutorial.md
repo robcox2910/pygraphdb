@@ -470,3 +470,13 @@ write Python to ask it things. PyGraphDB shows one way to fill each gap:
   file. See [persistence](concepts/persistence.md).
 
 Or install PyGraphDB and compare it with yours: `pip install fromscratch-pygraphdb`.
+
+<!-- series:next-tutorial:start -->
+## What's Next
+
+Want to go deeper? The [PyGraphDB docs](index.md) explain every idea from this tutorial in more detail and show what the full project can do.
+
+Next tutorial: [PyTSDB](https://robcox2910.github.io/pytsdb/tutorial/): you'll build a weather logbook that finds readings between two times, boils each hour down to a summary and forgets old ones.
+
+Or pick any other tutorial from the [Build It Yourself](https://robcox2910.github.io/tutorials/) page. Each one stands on its own, so you can start wherever you like.
+<!-- series:next-tutorial:end -->
