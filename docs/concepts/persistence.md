@@ -43,7 +43,8 @@ print(g2.get_node("alice").properties["name"])  # "Alice"
 
 ## In-Memory Serialization
 
-Sometimes you want a JSON string without saving to disk (for example, to send over a network):
+**Serialization** means turning your graph into text (here, JSON) that can
+be stored or sent somewhere, and back again. Sometimes you want a JSON string without saving to disk (for example, to send over a network):
 
 ```python
 from pygraphdb import graph_to_json, graph_from_json
@@ -67,7 +68,9 @@ So saving works like a careful student copying out their homework:
 3. **Swap** the fresh sheet in for the old one in a single instant step.
 
 At every moment there's a complete file: the old one or the new one, never
-half of each. Real databases like SQLite and PostgreSQL use the same trick.
+half of each. Redis uses the same trick when it saves its snapshot files.
+Databases like SQLite and PostgreSQL use a different safety net: a journal
+or write-ahead log, which lets them recover cleanly after a crash.
 The code lives in `atomic.py`.
 
 ## When a Save File Is Damaged
@@ -77,3 +80,8 @@ one of our save files at all, `load_graph` raises a `PersistenceError`
 that names the file. It never quietly hands back an empty database -- that
 would be like a game starting a brand-new save and then overwriting your
 old one the next time you pressed "save".
+
+## Next Up
+
+Head to [Queries](queries.md) to ask your graph questions in a language
+like Neo4j's Cypher.

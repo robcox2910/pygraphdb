@@ -2,7 +2,7 @@
 
 ## The Analogy
 
-When you type an address into Google Maps, it finds the **shortest route** from where you are to where you want to go. Our pathfinding algorithm does the same thing for graphs!
+When you type an address into a maps app, it works out a **route** from where you are to where you want to go. Our pathfinding algorithm finds the **shortest route** through a graph!
 
 Instead of streets and intersections, we have nodes and edges. Instead of distance in kilometers, we count the number of edges (hops) between nodes.
 
@@ -32,8 +32,16 @@ g.add_edge("e5", "Madrid", "Rome", rel_type="FLIGHT")
 
 # Shortest path from London to Rome
 path = shortest_path(g, "London", "Rome")
-# Result: London -> Madrid -> Rome (2 hops, not 3 via Paris-Berlin)
+print([city.node_id for city in path])
 ```
+
+Output:
+
+```
+['London', 'Madrid', 'Rome']
+```
+
+That's 2 hops, not 3 via Paris and Berlin.
 
 ## Finding ALL Paths
 
@@ -43,5 +51,18 @@ Sometimes you don't just want the shortest route -- you want to see all options!
 from pygraphdb import all_paths
 
 paths = all_paths(g, "London", "Rome")
-# Two paths: London->Paris->Berlin->Rome and London->Madrid->Rome
+for path in paths:
+    print(" -> ".join(city.node_id for city in path))
 ```
+
+Output:
+
+```
+London -> Paris -> Berlin -> Rome
+London -> Madrid -> Rome
+```
+
+## Next Up
+
+Head to [Pattern Matching](matching.md) to find every node or edge that
+fits a description.

@@ -35,10 +35,22 @@ g.add_edge("e3", "Bob", "Diana", rel_type="KNOWS")
 
 # BFS: Alice -> Bob, Charlie -> Diana
 bfs_order = [n.node_id for n in bfs(g, "Alice")]
+print(bfs_order)
 
 # DFS: Alice -> Bob -> Diana -> Charlie
 dfs_order = [n.node_id for n in dfs(g, "Alice")]
+print(dfs_order)
 ```
+
+Output:
+
+```
+['Alice', 'Bob', 'Charlie', 'Diana']
+['Alice', 'Bob', 'Diana', 'Charlie']
+```
+
+BFS visits both of Alice's friends before Diana, who is two steps away.
+DFS follows Bob all the way to Diana before coming back for Charlie.
 
 ## When to Use Which?
 
@@ -46,3 +58,8 @@ dfs_order = [n.node_id for n in dfs(g, "Alice")]
 |----------|----------|----------------|
 | BFS | Finding nearest neighbors, shortest paths | Ripples in a pond |
 | DFS | Exploring all possibilities, detecting cycles | Following a trail |
+
+## Next Up
+
+Head to [Pathfinding](pathfinding.md) to use BFS to find the shortest
+route between two nodes.

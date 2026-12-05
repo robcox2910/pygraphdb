@@ -52,6 +52,15 @@ print(len(teenagers))  # 3
 
 ## Installation
 
+The simple way to install it:
+
+```bash
+pip install fromscratch-pygraphdb
+```
+
+To work on the code, use [uv](https://docs.astral.sh/uv/getting-started/installation/),
+a tool that installs Python packages and runs projects:
+
 ```bash
 # Clone and install
 git clone https://github.com/robcox2910/pygraphdb.git
